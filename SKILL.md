@@ -5,7 +5,7 @@ license: CC-BY-4.0
 metadata:
   author: Eoghan Henn and contributors
   source: https://github.com/rebelytics/bing-grounding-query-analysis
-  version: "1.1.1"
+  version: "1.1.2"
 ---
 
 # Bing Grounding-Query Analysis
@@ -243,7 +243,7 @@ be **retrieval-language routing**: if the engine's grounding layer skews
 towards English regardless of the language the user prompted in, localised
 versions end up competing against their own English sibling for the same
 grounding queries — producing large per-version gaps with no page-level
-defect. The existing cuts attribute version gaps to indexation, hreflang,
+defect. The existing cuts attribute version gaps to indexing, hreflang,
 freshness or demand; this cut tests the routing mechanism they miss.
 
 How to run it:
